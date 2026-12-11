@@ -8,6 +8,7 @@ function render() {
  $('#cards').innerHTML = matches.map(l => `<article class="card"><div class="num"><span>${String(lessons.indexOf(l)+1).padStart(2,'0')} / ${l.cat.toUpperCase()}</span><span class="complete">${done.has(l.id)?'✓ VERSTANDEN':''}</span></div><h3>${l.title}</h3><p>${l.desc}</p><button data-lesson="${l.id}" aria-label="${l.title} öffnen">Modul öffnen <span>↗</span></button></article>`).join('') || '<p class="empty">Kein passendes Modul. Versuche einen anderen Suchbegriff.</p>';
  $('#module-count').textContent = lessons.length;
  $('#progress-fill').style.width = `${done.size/lessons.length*100}%`;
+ $('.progress').setAttribute('aria-valuemax',lessons.length);
  $('.progress').setAttribute('aria-valuenow',done.size);
  $('#progress-label').textContent = `${String(done.size).padStart(2,'0')} / ${lessons.length} MODULE VERSTANDEN`;
  $('#checklist').innerHTML = ['Analysis','Stochastik','Matrizen'].map(c => {const a=lessons.filter(l=>l.cat===c);return `<p class="checkrow"><span class="dot" style="margin-top:8px"></span><span>${c === 'Matrizen'?'Matrizenmodelle':c}<br><span class="status">${a.filter(l=>done.has(l.id)).length} / ${a.length} abgeschlossen</span></span></p>`}).join('');
