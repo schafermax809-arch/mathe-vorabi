@@ -14,3 +14,5 @@ Statische Website ohne Build oder Fremdbibliotheken. index.html direkt öffnen o
 
 Geprüft: numerische Referenzen mit unabhängigen Python-Berechnungen, Eingabeprüfung mit Dezimalkomma, Lösungs- und Tippstufen, Speichern und Wiederherstellen, getrennte Klausur-/Übungsantworten und Freischaltung nach Abgabe.
 
+Design v4: Punkt-Logo als eigenes SVG, dunkle Navigation und Aufgabenköpfe, animierte mathematische Motive, helle Arbeitskarten und Punkt-Raster für Rechenfelder. design.css ergänzt das Grundlayout. Animationen beachten prefers-reduced-motion. Desktop bei 1440 px und Handy bei 390 px visuell geprüft. Keine externen Schrift- oder Bildanfragen.
+
