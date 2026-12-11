@@ -16,3 +16,5 @@ Geprüft: numerische Referenzen mit unabhängigen Python-Berechnungen, Eingabepr
 
 Design v4: Punkt-Logo als eigenes SVG, dunkle Navigation und Aufgabenköpfe, animierte mathematische Motive, helle Arbeitskarten und Punkt-Raster für Rechenfelder. design.css ergänzt das Grundlayout. Animationen beachten prefers-reduced-motion. Desktop bei 1440 px und Handy bei 390 px visuell geprüft. Keine externen Schrift- oder Bildanfragen.
 
+Startseite v6: eigener Titelbereich mit lokalem SVG-Punktmotiv, Themenauswahl, Weiterlernen und Klausureinstieg. Start über Navigation oder Logo. Browser-Zurück/Vorwärts und direkte Anker #start, #aufgaben, #klausur, #lernstand werden unterstützt. Die Klausur- und Übungseingaben bleiben beim Wechsel getrennt erhalten.
+
